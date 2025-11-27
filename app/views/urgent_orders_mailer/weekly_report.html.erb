@@ -1,0 +1,9 @@
+Hello <%= @responsible.name %>,
+
+These are your urgent production orders with deadline in the next 7 days:
+
+<% @orders.each do |order| %>
+  - Order #<%= order.id %> (type: <%= order.type %>)
+  Deadline: <%= order.deadline_date&.strftime("%Y-%m-%d") %>
+  Status: <%= order.status %>
+<% end %>

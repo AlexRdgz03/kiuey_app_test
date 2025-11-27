@@ -1,2 +1,2 @@
-class NormalOrderPolicy < ProductionOrderPolicy
+class UrgentOrderPolicy < ProductionOrderPolicy
 end
