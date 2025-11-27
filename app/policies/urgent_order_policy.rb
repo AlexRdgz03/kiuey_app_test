@@ -1,0 +1,2 @@
+class NormalOrderPolicy < ProductionOrderPolicy
+end
